@@ -1,0 +1,6 @@
+INFO User login successful
+WARN Disk space low
+ERROR Database connection failed
+INFO Request handled
+ERROR Timeout occurred
+WARN CPU temperature high
